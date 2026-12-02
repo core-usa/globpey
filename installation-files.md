@@ -18,7 +18,7 @@
 | Application | Version | Download |
 |---|---|---|
 | **GlobPey Sales** | 5.0.2 | [Download](https://github.com/core-usa/globpey/releases/download/5/GlobPey_Sales_5_0_2.apk) |
-| **GlobPey Kiosk** | 5.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/5/GlobPey_Kiosk_5_0_0.apk) |
+| **GlobPey KDS** | 5.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/5/GlobPey_KDS_5_0_0.apk) |
 
 ### Version 4
 
