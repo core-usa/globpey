@@ -5,6 +5,8 @@
 | Application | Version | Download |
 |---|---|---|
 | **GlobPey Sales** | 7.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/7/GlobPey_Sales_7_0_0.apk) |
+| **GlobPey Kiosk** | 7.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/7/GlobPey_Kiosk_7_0_0.apk) |
+| **GlobPey Manager** | 7.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/7/GlobPey_Manager_7_0_0.apk) |
 
 ### Version 6
 
