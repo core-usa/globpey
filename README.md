@@ -26,7 +26,7 @@ To download a file, simply click the corresponding link. If you encounter any is
 | **GlobPey Sales** | 5.0.2 | [Download](https://github.com/core-usa/globpey/releases/download/5/GlobPey_Sales_5_0_2.apk) |
 | **GlobPey Kiosk** | 3.0.3 | [Download](https://github.com/core-usa/globpey/releases/download/3/GlobPey_Kiosk_3_0_3.apk) |
 | **GlobPey KDS** | 5.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/5/GlobPey_KDS_5_0_0.apk) |
-| **GlobPey Manager** | 2.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/2/GlobPey_Manager_2_0_0.apk) |
+| **GlobPey Manager** | 7.0.0 | [Download](https://github.com/core-usa/globpey/releases/download/7/GlobPey_Manager_7_0_0.apk) |
 
 ### Old Versions
 
